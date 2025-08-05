@@ -1,0 +1,6 @@
+nome = str("Luiz")
+idade = int(16)
+altura = float(1.83)
+adolescente = bool(True)
+adulto = bool(False)
+print(f"Meu nome é {nome} e eu tenho {idade} anos {altura} eu sou adolescente? {adolescente} eu sou adulto {adulto} (true=verdade, false=falso).")

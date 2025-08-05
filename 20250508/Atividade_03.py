@@ -1,0 +1,5 @@
+nome = str("Luiz")
+idade = int(16)
+altura = float(1.83)
+adolescente = bool(True)
+adulto = bool(False)

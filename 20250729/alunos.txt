@@ -1,0 +1,3 @@
+luiz=10.0
+theo=2.0
+marcelo=5.0
